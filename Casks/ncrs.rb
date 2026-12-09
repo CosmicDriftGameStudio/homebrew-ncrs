@@ -1,10 +1,10 @@
 cask "ncrs" do
-  version "2.0.2"
+  version "2.0.3"
 
   # Both hashes, because Homebrew picks by the machine it runs on: a cask with
   # only one sha256 fails on the other architecture.
-  sha256 arm:   "095091b4ca34ba6b553d52d67d45b1c674d7162b13bc8adadb2ec6c9306d6f76",
-         intel: "81a781c9119428e2ad6dadaef057fd3ba1f4609c01dce80495d1c2ea497e66d6"
+  sha256 arm:   "fa9bd0b44b83a61762a369ee3696186ea3e15e270fbbfd55013bcdb907badd24",
+         intel: "129b136f232c6b3852b3d965eeefb51e204e65423c7731ecd3e17bf44ccbd97c"
 
   # Homebrew's vocabulary is arm/intel; the release names the files after the
   # Rust target triple.
